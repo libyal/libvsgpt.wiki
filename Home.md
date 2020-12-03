@@ -4,7 +4,6 @@ Note that this project currently only focuses on the analysis of the format.
 
 Project information:
 
-
 * Status: experimental
 * Licence: LGPLv3+
 
